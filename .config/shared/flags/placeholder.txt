@@ -1,0 +1,6 @@
+Feature flags and configuration options
+---
+flag_enable_analytics: true
+flag_new_ui: false
+flag_beta_features: CTF{almost}
+flag_maintenance_mode: false

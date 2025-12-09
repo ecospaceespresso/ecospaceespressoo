@@ -1,0 +1,12 @@
+FINAL RESULTS (DEPRECATED)
+==========================
+
+This data is no longer considered valid.
+
+Measurement Date: 2022-04-20
+Sample Count: 145
+Average Temperature: 22.3°C
+Standard Deviation: 3.4°C
+
+NOTE: Results were superseded by 2023 data collection.
+Archive status: For historical reference only.

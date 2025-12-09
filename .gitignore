@@ -1,0 +1,16 @@
+*.log
+*.pyc
+__pycache__/
+.DS_Store
+*.swp
+*.swo
+node_modules/
+build/
+dist/
+.env
+.env.local
+*.db
+*.sqlite
+tmp/
+temp/
+cache/

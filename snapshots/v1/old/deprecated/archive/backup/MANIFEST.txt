@@ -1,0 +1,11 @@
+# Snapshot v1 - Old state from 2020
+# Not recommended for reference
+
+Files in snapshot:
+- sensor_configs/old_cfg.ini
+- calibration/2020_baseline.dat
+- firmware/v1.2.3.bin
+
+Status: ARCHIVED
+Reason: Configuration outdated
+Use snapshot/v2 instead for current state

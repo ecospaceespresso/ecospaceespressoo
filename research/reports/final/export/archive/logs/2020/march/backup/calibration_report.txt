@@ -1,0 +1,15 @@
+# March 2020 Calibration Backup
+
+Equipment Used:
+- Reference thermometer: Fluke 1586
+- Calibration chamber: ±0.1°C
+- Test points: -5, 0, 10, 20, 25, 30°C
+
+Results:
+All sensors passed calibration within spec.
+Offset corrections logged: offsets_2020_march.dat
+
+Archive: research/reports/final/export/archive/logs/2020/march/backup/
+
+Status: Completed and archived
+Note: CTF{nope_not_here}

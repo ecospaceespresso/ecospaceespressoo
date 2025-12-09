@@ -1,0 +1,27 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Primary Location",
+        "sensor_count": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-73.9857, 40.7484]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Secondary Location",
+        "sensor_count": 4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-73.9876, 40.7505]
+      }
+    }
+  ]
+}

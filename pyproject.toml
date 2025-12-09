@@ -1,0 +1,10 @@
+name = "ecospace_lab"
+version = "2.3.1"
+description = "Environmental monitoring research"
+authors = [
+    {name = "Research Team", email = "research@ecospace.local"},
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=6.0", "black>=21.0"]
+docs = ["sphinx>=4.0"]

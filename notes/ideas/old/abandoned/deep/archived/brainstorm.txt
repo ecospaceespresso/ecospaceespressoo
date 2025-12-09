@@ -1,0 +1,24 @@
+## Research Notes - Ideas
+
+### Abandoned Ideas (2019-2020)
+
+1. Wireless sensor mesh - too much interference
+2. IR thermometers - required line-of-sight
+3. Acoustic array - too noisy cafe environment
+4. CV-based occupancy - privacy concerns
+
+### Viable Approaches
+- Wired thermal sensors (current)
+- PIR motion detection
+- RFID entry counters
+
+### Comments from notebook:
+"people chase squares, but I follow the birds"
+"espresso hides in ecospace"
+
+### False flags scattered:
+CTF{wrong_way}
+CTF{almost_found_it}
+
+### Reality:
+Data is in final export archives

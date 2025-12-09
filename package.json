@@ -1,0 +1,22 @@
+{
+  "project": "EcoSpace Laboratory",
+  "version": "2.3.1",
+  "description": "Environmental monitoring research platform",
+  "author": "Research Team",
+  "license": "MIT",
+  "dependencies": {
+    "python": ">=3.8",
+    "numpy": ">=1.20.0",
+    "pandas": ">=1.3.0",
+    "flask": ">=2.0.0",
+    "requests": ">=2.25.0"
+  },
+  "scripts": {
+    "start": "python src/main.py",
+    "test": "pytest tests/",
+    "build": "bash build.sh"
+  },
+  "notes": "See logs/production/2021/november/ for historical data",
+  "hint": "people chase squares, but I follow the birds",
+  "false_flag": "CTF{wrong_way}"
+}

@@ -1,0 +1,13 @@
+ABANDONED REVISION 1
+====================
+
+This approach didn't work out. The initial methodology was flawed.
+
+Notes:
+- Sample size too small
+- Measurement error too high
+- Equipment calibration issues
+
+Status: DISCONTINUED
+Reason: Results unreliable
+Date: 2022-06-15

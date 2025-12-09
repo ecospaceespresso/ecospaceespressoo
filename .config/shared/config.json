@@ -1,0 +1,19 @@
+{
+  "version": "1.0.0",
+  "app_name": "EcoSpace Laboratory",
+  "environment": "development",
+  "features": {
+    "data_sync": true,
+    "real_time_updates": true,
+    "export_pdf": true
+  },
+  "api_endpoints": {
+    "primary": "https://api.ecospace.local",
+    "backup": "https://backup.ecospace.local",
+    "timeout_ms": 5000
+  },
+  "logging": {
+    "level": "info",
+    "format": "json"
+  }
+}
